@@ -1,8 +1,8 @@
 {
   "versionCode": 10,
   "versionName": "1.9",
-  "apkUrl": "",
-  "sha256": "c6e14f1a15f229e90cb75d7493e79b4a54655ced6cf0c79ba6b534c911d5d9f9",
-  "changelog": "Initial update-channel placeholder. APK delivery URL is not configured yet.",
+  "apkUrl": "https://raw.githubusercontent.com/deirdeezy/fs-night-handoff-ea370bd673cf/main/releases/final-shift-latest.apk",
+  "sha256": "77ed0c5462f1a8228aaa57cb7431ae0ff11965179f806bfa92955093fd9deafb",
+  "changelog": "Initial updater-enabled 1.9 build. This should report up to date until a newer version is published.",
   "required": false
 }
